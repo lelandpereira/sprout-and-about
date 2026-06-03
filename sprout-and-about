@@ -1,0 +1,5 @@
+cd "Documents/Leland Workspace/sprout-and-about"
+git add .
+git commit -m "Build Sprout & About"
+git remote add origin https://github.com/YOUR_USERNAME/sprout-and-about.git
+git push -u origin main
